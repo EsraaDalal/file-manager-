@@ -1,0 +1,231 @@
+.files-tables {
+  width: 90%;
+  padding: 20px;
+}
+
+.upload {
+  margin-top: 15px;
+  font-size: 30px;
+}
+
+.upload-buttons {
+  display: flex;
+  align-items: center; 
+  gap: 15px; 
+}
+
+.upload button {
+  margin-bottom: 20px;
+  padding: 12px;
+  background-color: #ffffff;
+  color: #2f2e2e;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.upload button.file {
+  margin-left: 54%;
+}
+
+@media (max-width: 768px) {
+  .upload button {
+    margin-left: 0%;
+    margin-bottom: 0px;
+   font-size: 11px;
+  } 
+  .upload button.file {
+    margin-left: 0;
+  }
+}
+
+.upload .action-button {
+  background-color: #ffffff;
+  margin-left: -220px;
+}
+
+.upload button:hover {
+  background-color: #8b6bc7;
+  color: #fff;
+}
+
+.file-table {
+  width: 70%;
+  border-collapse: collapse;
+  margin: 0px;
+}
+
+.file-table th, .file-table td {
+  border: 1px solid #ddd;
+  padding: 6px;
+  text-align: left;
+  color: #2f2e2e;
+  word-wrap: break-word; 
+ 
+  max-width: 100px;
+}
+
+.file-table td {
+  padding: 6px; 
+ 
+}
+
+
+
+.file-table input[type="checkbox"] {
+  width: 24px; 
+  height: 20px; 
+  cursor: pointer;
+  accent-color: #8b6bc7; 
+}
+
+.file-table th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+ 
+}
+
+.file-table td svg {
+  color: #6c757d;
+  margin-right: 20px;
+  vertical-align: middle;
+  font-size: 25px;
+}
+.file-table td button:hover{
+  background-color: #fff;
+  color: #2f2e2e;
+}
+
+@media (max-width: 768px) {
+  .file-table {
+    width:0;
+    border-collapse: collapse;
+    margin: 0px;
+  }
+  
+  .file-table th{
+    font-size: 10px;
+   
+  }
+  .file-table td{
+    font-size: 11px;
+   
+  }
+  .file-table td svg{
+    font-size: 20px;
+   
+  }
+ }
+
+  
+.dropdown-wrapper {
+  position: relative;
+}
+
+.dropdown-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 23px;
+  margin-left: 10px;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 2px;
+  width: 160px;
+  background: white;
+  border-radius: 7px;
+  border: 1px solid #d6d0d0;
+  list-style: none;
+  padding: 6px;
+  margin: 0;
+  z-index: 1000;
+  
+}
+@media (max-width: 768px) {
+  .dropdown-menu {
+    font-size: 15px;
+    width: 100px;
+    padding: 0px;
+    left: -50px;
+  } }
+
+.dropdown-menu li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.dropdown-menu li:hover {
+  background: #8b6bc7;
+  color: #fff;
+  border-radius: 6px;
+ 
+}
+.file-preview {
+  margin-top: 20px;
+  width: 150px;
+}
+
+.file-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 20px;
+  width: 400px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+}
+
+.file-icon {
+  font-size: 30px;
+  margin-right: 10px;
+}
+
+.filupload-details {
+  display: flex;
+ justify-content: start;
+ border: #fff;
+}
+
+.file-name {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.file-size {
+  color: #888;
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+input[type="file"]{
+  background-color: #f3f1f5; 
+  color: rgb(9, 9, 9);
+  padding: 40px 10px !important; 
+  border: none; 
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer; 
+  height: 40px;
+  width: 500px !important;
+}
+
+

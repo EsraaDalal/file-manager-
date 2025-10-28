@@ -1,0 +1,111 @@
+table {
+    width: 50%;
+    margin-top: 60px;
+    margin-left: 50px;
+  }
+  
+  th, td {
+    border: none;
+   
+    padding: 5px ;
+    text-align: initial;
+   
+  }
+
+ 
+  th {
+   color: #8a8888;
+    font-weight: bold;
+    font-size: 17px;
+  }
+  td svg{
+    color: #6c757d;
+    margin-right: 7px;
+    vertical-align: middle;
+    font-size: 25px;
+  }
+  td button{
+    margin-left: 10px;
+    width: auto;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #ffffff;
+    color: #2f2e2e;
+    border-radius: 6px;
+     border-color: rgb(0 0 0 / .1);
+    font-size: 16px;
+    cursor: pointer;
+  }
+  td button:hover{
+    background-color: #8b6bc7;
+    color: #fff;
+  }
+.members:hover{
+    background-color:red;
+    color: #fff;
+  }
+  .headerSearchContainer {
+    display: flex; 
+    align-items: center; 
+    border-radius: 4px;
+    position: relative;
+    margin-left: 60px;
+    margin-top: 50px;
+  }
+  
+  .headerSearch {
+    width: 35%;
+    height: 35px;
+    border: 1px solid #3e3e3e;
+    border-radius: 6px;
+    outline: none;
+    padding-left: 30px;
+  }
+  
+  .searchIcon {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    opacity: 0.7;
+    color: #777373;
+  }
+  
+  .searchButton {
+    margin-left: 10px;
+    height: 35px;
+    padding: 0 15px; 
+    background-color: #8b6bc7;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .searchButton:hover {
+    background-color: #5a33a8;
+    color: #fff;
+  }
+  
+ 
+  
+
+    @media (max-width: 768px) {
+      table{
+        width: auto;
+      }
+      th, td{
+        font-size: 15px;
+       padding-right: 10px;
+       padding-left: 0px;
+      } 
+      
+      .headerSearch{
+        width: 80%;
+      }
+      .searchButton {
+        margin-left: 5px;
+        padding: 0 10px;
+      }
+    }    

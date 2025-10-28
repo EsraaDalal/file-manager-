@@ -1,0 +1,52 @@
+table {
+    width: 45%;
+    margin-top: 60px;
+    margin-left: 50px;
+  }
+  
+  th, td {
+    border: none;
+   
+    padding: 5px ;
+    text-align: initial;
+   
+  }
+
+ 
+  th {
+   color: #8a8888;
+    font-weight: bold;
+    font-size: 17px;
+  }
+  td svg{
+    color: #6c757d;
+    margin-right: 7px;
+    vertical-align: middle;
+    font-size: 25px;
+  }
+  td button{
+    margin-left: 10px;
+    width: auto;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #ffffff;
+    color: #2f2e2e;
+    border-radius: 6px;
+     border-color: rgb(0 0 0 / .1);
+    font-size: 16px;
+    cursor: pointer;
+  }
+  td button:hover{
+    background-color: #8b6bc7;
+    color: #fff;
+  }
+
+  
+@media (max-width: 768px){
+  td button{
+    display: flex;
+    align-items: center;
+    font-size: 10px;
+  }
+ 
+}

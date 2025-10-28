@@ -1,0 +1,74 @@
+/* .app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 20%;
+  background: #f4f4f4;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+}
+
+.folder-item {
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+.content {
+  width: 60%;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.file-table {
+  margin-top: 20px;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.file-item:hover {
+  background-color: #f0f0f0;
+}
+
+.file-icon {
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.file-name {
+  font-size: 16px;
+}
+
+.dropdown-button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.file-details {
+  width: 20%;
+  background: #fff;
+  padding: 20px;
+  border-left: 1px solid #ddd;
+}
+
+.placeholder {
+  text-align: center;
+  color: #888;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+} */
